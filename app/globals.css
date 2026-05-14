@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #e11d2e;
+  --brand-dark: #8a0f1c;
+  --cream: #fff6e5;
+  --ink: #1a0d07;
+  --mustard: #f5b324;
+}
+
+html, body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
